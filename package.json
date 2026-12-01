@@ -7,8 +7,8 @@
     "css:watch": "tailwindcss -i ./src/BlazorCleanShop.Web/Styles/tailwind.css -o ./src/BlazorCleanShop.Web/wwwroot/tailwind.generated.css --watch"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "4.3.3",
-    "daisyui": "5.7.46",
-    "tailwindcss": "4.3.3"
+    "@tailwindcss/cli": "4.3.5",
+    "daisyui": "5.8.3",
+    "tailwindcss": "4.3.5"
   }
 }
